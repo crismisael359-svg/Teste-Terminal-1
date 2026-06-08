@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    background-color:navy;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+main{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    flex:1;
+    border:1px solid #ccc;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background-color: #eee;
+}
